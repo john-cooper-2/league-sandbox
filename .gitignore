@@ -1,4 +1,4 @@
-# Riot API keys and other secrets: never commit these
+# Secrets
 .env
 .env.*
 config.local.js
