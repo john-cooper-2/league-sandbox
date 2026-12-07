@@ -14,12 +14,11 @@
       <p class="lede">Small tools and experiments built on the Riot Games League of Legends API.</p>
     </header>
 
-    <section aria-labelledby="features-title">
-      <h2 id="features-title">Features</h2>
-      <!-- Filled in by features.js. To add a feature, add an entry to the FEATURES list there. -->
-      <ul class="features" id="feature-list"></ul>
-      <p class="empty" id="feature-empty" hidden>No features yet. They'll show up here as they're built.</p>
-    </section>
+    <!-- Tabs and panels are built by features.js from the FEATURES list. -->
+    <div class="tabs">
+      <div class="tab-list" id="tab-list" role="tablist" aria-label="Features" aria-orientation="vertical"></div>
+      <div class="tab-panels" id="tab-panels"></div>
+    </div>
   </main>
 
   <footer>

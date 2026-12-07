@@ -6,15 +6,15 @@ A collection of small tools and experiments built on the [Riot Games API](https:
 
 | Path | Contents |
 | --- | --- |
-| `index.html` | The hub page that lists every feature |
-| `style.css` | Styles for the hub page |
-| `features.js` | The list of features shown on the hub (`FEATURES`) |
-| `features/<id>/` | One folder per feature, each with its own `index.html` |
+| `index.html` | The page: one tab per feature |
+| `style.css` | Styles for the page |
+| `features.js` | The list of features (`FEATURES`), which builds the tabs |
+
+Each tab has its own link, such as `index.html#lp-graph`.
 
 ## Adding a feature
 
-1. Create `features/<id>/index.html` (plus any files it needs).
-2. Add an entry to `FEATURES` in `features.js`: `id`, `name`, `description`, and `status` (`'live'` or `'in progress'`).
+Add an entry to `FEATURES` in `features.js`: `id` (used in the tab's link), `name`, `summary`, `shows` (a list of what it will show), and `status` (`'planned'`, `'in progress'` or `'live'`). It appears as a new tab.
 
 ## API keys
 
